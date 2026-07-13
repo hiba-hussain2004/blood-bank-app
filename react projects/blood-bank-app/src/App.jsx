@@ -5,12 +5,23 @@ import heroImg from './assets/hero.png'
 import './App.css'
 
 import HomePage from './component/HomePage'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import AddDonor from './component/AddDonor'
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <HomePage/>
+      <BrowserRouter>
+      <Routes>
+      <Route path="/" element={<AddDonor />} />
+
+
+
+      </Routes>
+      
+      
+      </BrowserRouter>
     </>
   )
 }
