@@ -32,6 +32,7 @@ const ViewDonor = () => {
               <th>  Name</th>
               <th> Age</th>
               <th> Gender</th>
+              <th> Blood Group</th>
               <th> Phone</th>
               <th> City</th>
               <th>  Weight (kg) </th>
