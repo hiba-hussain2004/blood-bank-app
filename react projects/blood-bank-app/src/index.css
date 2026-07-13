@@ -1,0 +1,179 @@
+
+
+body{
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg,#f8f4ff,#e9f2ff);
+}
+
+
+
+.navbar{
+    background: linear-gradient(90deg,#c62828,#e53935) !important;
+    padding: 12px 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.navbar-brand{
+    color: white !important;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link{
+    color: white !important;
+    margin-left: 18px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #ffe082 !important;
+}
+
+
+
+.home-page{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 85vh;
+}
+
+.home-card{
+    width: 700px;
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(94,85,145,.25);
+}
+
+.home-card h1{
+    color: #c62828;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.home-card p{
+    color: #555;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.home-btn{
+    background: #c62828;
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.home-btn:hover{
+    background: #a31515;
+}
+
+
+.form-box{
+    background:#f8f4ff;
+    padding:40px;
+    border-radius:20px;
+    border:1px solid #d8c8f3;
+    box-shadow:0 12px 30px rgba(94,85,145,.25);
+}
+
+.form-label{
+    font-weight:600;
+    color:#444;
+}
+
+.form-control,
+.form-select{
+    border-radius:10px;
+    padding:10px;
+    border:1px solid #c9c9c9;
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:#c62828;
+    box-shadow:0 0 5px rgba(198,40,40,.4);
+}
+
+
+
+.btn-dark{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    background:#c62828;
+    border:none;
+}
+
+.btn-dark:hover{
+    background:#a31515;
+}
+
+
+
+.table{
+    background:#f8f4ff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(94,85,145,.20);
+}
+
+.table th{
+    background:#c62828;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.table td{
+    text-align:center;
+    background:#fdfbff;
+    vertical-align:middle;
+}
+
+.table-striped tbody tr:nth-child(even){
+    background:#f3ecff;
+}
+
+.table tbody tr:hover{
+    background:#ffeaea;
+}
+
+
+
+.page-title,
+h2,
+h3{
+    color:#c62828;
+    font-weight:bold;
+}
+
+
+@media(max-width:768px){
+
+    .home-card{
+        width:95%;
+        padding:30px;
+    }
+
+    .home-card h1{
+        font-size:30px;
+    }
+
+    .table{
+        font-size:14px;
+    }
+}
