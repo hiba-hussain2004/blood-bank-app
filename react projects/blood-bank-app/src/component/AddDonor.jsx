@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useState } from 'react'
+import DonorNavigation from './DonorNavigation'
 
 const AddDonor = () => {
     const [input, changeInput] = useState(
@@ -37,6 +38,9 @@ const AddDonor = () => {
         )
     }
     return (
+        <div>
+
+       <DonorNavigation/>
         <div className="container mt-5">
             <div className="card shadow p-4 form-box">
                 <h3 className="text-center mb-4">ADD DONOR</h3>
@@ -165,6 +169,8 @@ const AddDonor = () => {
                 </div>
             </div>
         </div>
+
+         </div>
 
     )
 }

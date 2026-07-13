@@ -15,7 +15,8 @@ function App() {
     <>
       <BrowserRouter>
       <Routes>
-      <Route path="/" element={<AddDonor />} />
+      <Route path="/" element={<HomePage />} />
+      <Route path="/add" element={<AddDonor />} />
       <Route path="/view" element={<ViewDonor/>} />
 
 
